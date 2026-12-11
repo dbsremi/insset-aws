@@ -17,4 +17,4 @@ metadata:
 spec:
   type: load-balancer
   lifecycle: experimental
-  owner: devops
+  owner: students
