@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: Dubois-alb
+  title: Dubois-alb
+  annotations:
+    aws.amazon.com/arn: arn:aws:elasticloadbalancing:us-east-1:309887756453:loadbalancer/app/restaurant-alb-public/2017d885e496e3a5
+    github.com/project-slug: remidbs/insset-aws
+  tags:
+    - aws
+    - alb
+    - load-balancer
+    - terraform
+  links:
+    - url: http://restaurant-alb-public-770210538.us-east-1.elb.amazonaws.com
+      title: Site restaurant
+spec:
+  type: load-balancer
+  lifecycle: experimental
+  owner: devops
